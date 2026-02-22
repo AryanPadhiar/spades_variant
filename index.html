@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trump Builder – Spades x Euchre Variant</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Trump Builder</h1>
+      <p>A 4-player trick-taking card game inspired by Spades and Euchre.</p>
+    </header>
+
+    <main>
+      <section class="panel" id="setup-panel">
+        <h2>Game Setup</h2>
+        <label for="human-count">Human players</label>
+        <select id="human-count">
+          <option value="1">1 human + 3 bots</option>
+          <option value="2">2 humans + 2 bots</option>
+          <option value="3">3 humans + 1 bot</option>
+          <option value="4">4 humans</option>
+        </select>
+        <button id="start-btn">Start Game</button>
+      </section>
+
+      <section class="panel hidden" id="bidding-panel">
+        <h2>Bidding</h2>
+        <p>
+          Initial deal: 5 cards each. Players bid tricks and choose trump.
+          Bid winner must take at least their bid. Minimum bid is 5 in opening cycle and 2 in regular rounds.
+        </p>
+        <div id="bid-status"></div>
+        <div id="bid-controls" class="controls"></div>
+      </section>
+
+      <section class="panel hidden" id="table-panel">
+        <h2>Table</h2>
+        <div id="round-info"></div>
+        <div id="trick-area"></div>
+        <div id="play-controls" class="controls"></div>
+      </section>
+
+      <section class="panel hidden" id="score-panel">
+        <h2>Scores</h2>
+        <div id="scoreboard"></div>
+        <button id="next-round-btn" class="hidden">Next Round</button>
+      </section>
+
+      <section class="panel" id="rules-panel">
+        <h2>Variant Rules Implemented</h2>
+        <ul>
+          <li>Exactly 4 seats. Missing humans are auto-filled by bots.</li>
+          <li>Opening auction starts after each player receives 5 cards.</li>
+          <li>Current high bidder picks the trump suit and target tricks.</li>
+          <li>After bidding, remaining cards are dealt and players play out all tricks.</li>
+          <li>Follow suit if possible; if you can beat the current winning card in-suit, you must.</li>
+          <li>If unable to follow suit, trump may be used to win the trick.</li>
+          <li>Bid winner succeeds by taking at least bid tricks; others score their won tricks.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

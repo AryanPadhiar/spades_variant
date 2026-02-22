@@ -1,0 +1,94 @@
+:root {
+  --bg: #0f172a;
+  --panel: #1e293b;
+  --text: #f8fafc;
+  --accent: #38bdf8;
+  --muted: #94a3b8;
+  --good: #22c55e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at top, #1d4ed8 0%, var(--bg) 45%);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+header {
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+main {
+  display: grid;
+  gap: 1rem;
+  padding: 0 1rem 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.panel {
+  background: rgba(30, 41, 59, 0.92);
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.controls,
+#trick-area,
+#scoreboard,
+#bid-status,
+#round-info {
+  margin-top: 0.8rem;
+}
+
+.hidden {
+  display: none;
+}
+
+button,
+select {
+  background: #0b1220;
+  color: var(--text);
+  border: 1px solid #3b82f6;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  margin-right: 0.4rem;
+  margin-bottom: 0.4rem;
+}
+
+button:hover {
+  cursor: pointer;
+  background: #172554;
+}
+
+button.card {
+  min-width: 84px;
+  text-align: center;
+  background: #111827;
+  border-color: #64748b;
+}
+
+button.card.playable {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px #0ea5e9;
+}
+
+.player-row {
+  border-top: 1px solid #334155;
+  padding-top: 0.4rem;
+  margin-top: 0.4rem;
+}
+
+.status-good {
+  color: var(--good);
+}
+
+.status-muted {
+  color: var(--muted);
+}
